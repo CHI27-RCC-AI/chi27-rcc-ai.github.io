@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FEFEFA">
+<meta name="description" content="Join our CHI 2027 workshop in Pittsburgh to evaluate how AI affects trust, communication, and shared understanding in healthcare. Submit a position paper or provocation.">
+<title>Toward Relationship-Centered Care with AI: Evaluating AI’s Impact on Relational Outcomes in Healthcare · CHI 2027 Workshop</title>
+<style>
+:root{color-scheme:light;--paper:#FEFEFA;--ink:#1e345b;--rule:#9ab2a6;--gold:#f6c453;--coral:#ec696b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{background:var(--paper);color:var(--ink);margin:0;font:400 1.105rem/1.6 "Avenir Next",Avenir,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{margin:auto;width:min(84%,820px)}
+a,button{font:inherit;color:var(--ink);text-decoration-thickness:1px;text-underline-offset:4px}
+button{background:transparent;border:0;cursor:pointer;padding:0;text-decoration:underline}
+a:hover,button:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:5px}
+.skip{position:fixed;top:-100px;background:var(--paper);padding:10px;z-index:3}.skip:focus{top:0}
+header{padding:clamp(26px,3.2vw,42px) 0 clamp(36px,3.6vw,48px);text-align:center}
+.logo{display:flex;align-items:center;justify-content:center;gap:17px;width:max-content;margin:auto;text-decoration:none;color:var(--ink)}
+.logo span{border-left:1.25px solid #30466b;padding:7px 0 7px 18px;font-size:1.115rem;font-family:"Avenir Next",Avenir,Arial,sans-serif;font-weight:800;line-height:1.2;letter-spacing:.135em;text-transform:uppercase;transform:translateY(4px)}.logo svg{display:block;width:143px;height:auto;overflow:visible}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 6px;margin-top:28px}
+nav a{font-size:.875rem;line-height:1.4;text-transform:uppercase;color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;letter-spacing:.01em}
+nav a[aria-current],nav a:hover{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:7px}nav a[aria-current]{font-weight:700}
+h1,h2,h3,p,figure{margin:0}h1{color:var(--ink);font-family:"Avenir Next",Avenir,"Trebuchet MS",sans-serif;font-size:clamp(1.85rem,3.42vw,2.22rem);font-weight:700;line-height:1.22;letter-spacing:-.027em;text-wrap:balance}
+h1 span{text-wrap:balance;font-weight:400;font-size:.9em;margin-top:6px;display:block;letter-spacing:-.025em}
+.info{font-size:1.035rem;line-height:1.6;margin-top:16px;color:var(--ink)}
+figure{margin-top:clamp(20px,3vw,30px)}
+figure img{width:100%;display:block;height:auto;aspect-ratio:1921/819}
+.intro{margin-top:18px}p+p{margin-top:1.18em}
+section{margin-top:62px}
+h2{color:var(--ink);font-size:1.135rem;line-height:1.35;text-transform:uppercase;margin-bottom:7px;letter-spacing:.012em;font-weight:700}
+h3{font-size:1.08rem;font-weight:600;color:var(--ink)}
+strong{font-weight:650;color:var(--ink)}em{font-weight:400}
+section > h2,.subhead.guidelines-title{
+  font-size:clamp(1.375rem,1.125rem + 1vw,1.625rem);
+  line-height:1.24;
+  letter-spacing:.005em;
+  text-transform:uppercase;
+  text-wrap:balance;
+  margin-bottom:13px;
+}
+#themes{margin-top:clamp(44px,6vw,62px)}
+#themes > h2 + .topic{margin-top:16px}
+.topic{margin-top:22px}.topic h3,.subhead{font-size:1.15rem;font-weight:700;margin-bottom:4px;line-height:1.4}.subhead{margin-top:32px}.guidelines{margin-top:12px}.guidelines div{grid-template-columns:1fr 2fr}.guidelines dd{min-width:0}#participation details{border-bottom:1px solid var(--rule)}@media(max-width:700px){.guidelines div{grid-template-columns:1fr}}
+dl{margin:21px 0 14px}dl div{display:grid;grid-template-columns:1fr 1.5fr;gap:25px;padding:15px 0;border-top:1px solid var(--rule)}dl div:last-child{border-bottom:1px solid var(--rule)}dt{font-weight:600}dd{margin:0;color:var(--ink)}
+.tools{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:16px;font-size:1rem}
+details{border-top:1px solid var(--rule);margin-top:22px}details+details{margin-top:0;border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;display:flex;list-style:none;align-items:center;justify-content:space-between;gap:18px;font-weight:600;padding:16px 0;color:var(--ink)}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:1.4rem;line-height:1}details[open] summary:after{content:"−"}details p{padding:0 30px 20px 0}
+#organizers .team{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:32px 20px;margin:26px 0 30px;padding:0}
+.team li{display:flex;flex-direction:column;align-items:center;flex:0 0 calc((100% - 60px)/4);min-width:0;text-align:center}
+.team .portrait{display:block;width:min(100%,126px);aspect-ratio:1;overflow:hidden;border-radius:50%;margin:0 auto 13px;background:#d6e4cd}
+.team img{display:block;width:100%;height:100%;object-fit:cover}
+.portrait.yasaman-sefidgar img,.portrait.minjung-park img{object-position:center 12%}
+.portrait.woosuk-seo img{transform:translate(-2%,-4%) scale(1.29)}
+.portrait.hyunggu-jung img{object-position:left center;transform:translate(13%,10%) scale(1.43)}
+.team h3{text-wrap:balance;font-size:1.055rem;line-height:1.35;font-weight:650}
+.team p{max-width:100%;margin:3px 0 0;font-size:.9rem;line-height:1.4;text-wrap:balance}
+.team .role{font-weight:550;margin-top:7px}
+.team .email{margin-top:auto;padding-top:8px;font-size:.875rem;overflow-wrap:anywhere;color:#405472;min-height:calc(8px + 2.8em)}
+.team .email a{color:inherit;text-underline-offset:3px;text-decoration-color:rgba(64,84,114,.45)}
+.team .email a:hover,.team .email a:focus-visible{text-decoration-color:currentColor}
+.portrait.isabel-schwaninger img{object-position:center 20%}
+.guidelines strong{font-weight:750}
+#participation a[href="#submission-guidelines"]{background:#ffedaf;text-underline-offset:2px}
+.guidelines-title{width:fit-content;background:linear-gradient(transparent 68%,#ffe292 68%,#ffe292 94%,transparent 94%)}
+.guidelines .deadline{background:#ffedaf;box-shadow:inset 5px 0 var(--gold)}
+.guidelines .deadline dt{padding-left:16px}
+.guidelines .deadline dt,.guidelines .deadline time{font-weight:750}
+@media(max-width:700px){.guidelines .deadline dd{padding-left:16px}}
+@media(max-width:710px){.team li{flex-basis:calc((100% - 40px)/3)}.team .portrait{width:min(100%,112px)}}
+@media(max-width:525px){.team li{flex-basis:calc((100% - 20px)/2)}#organizers .team{row-gap:26px}.team h3{font-size:1rem}.team .portrait{width:min(100%,105px)}}
+@media(max-width:300px){.team li{flex-basis:100%}}
+footer{border-top:1px solid var(--rule);margin:62px 0 0;padding:28px 0 54px;display:flex;flex-wrap:wrap;gap:16px 30px;font-size:.96rem}footer a:last-child{margin-left:auto}
+dialog{width:min(90%,440px);padding:30px 32px 33px;color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:14px}dialog::backdrop{background:#070b21b8}dialog h2{margin:0 28px 13px 0}dialog p{font-size:1rem}dialog a{display:block;margin-top:15px;font-size:1rem}.close{position:absolute;top:12px;right:14px;text-decoration:none;padding:4px 10px;font-size:1.5rem}
+@media(max-width:920px){.wrap{width:89%}nav{justify-content:center;gap:14px 24px;flex-wrap:wrap}nav a{font-size:.82rem}}
+@media(max-width:700px){.wrap{width:90%}header{padding:29px 0 36px}.logo{gap:12px}.logo svg{width:119px}.logo span{font-size:.95rem;padding:6px 0 6px 13px}nav{margin:20px auto 0;gap:12px 20px;max-width:430px;padding:0}nav a{font-size:.8rem}h1{font-size:clamp(1.6rem,5.8vw,2rem);line-height:1.2}h1 span{font-size:.82em;line-height:1.32;margin-top:10px}.info{font-size:.95rem;margin-top:14px}body{font-size:1.02rem;line-height:1.62}.intro{margin-top:15px}section{margin-top:44px}h2{font-size:1.04rem}dl div{grid-template-columns:1fr;gap:3px}footer{margin-top:40px;gap:12px 22px}footer a:last-child{margin-left:0}}
+@media(max-width:425px){.logo svg{width:108px}.logo span{font-size:.89rem}nav{column-gap:16px;row-gap:11px}nav a{font-size:.78rem}figure img{aspect-ratio:1.92;object-fit:cover}.info span{display:block}.info>i{display:none}}
+nav{flex-wrap:wrap;gap:15px 12px;justify-content:space-between;padding:0}
+nav .archive{background:#eef4dc;border:1px solid currentColor;border-radius:20px;padding:5px 13px;font-weight:600;line-height:1.4}
+nav .archive:hover{box-shadow:0 0 0 1px currentColor;text-decoration:none}
+.panel-lineup{margin-top:20px;padding:17px 0;display:flex;align-items:center;gap:18px;border-block:1px solid var(--rule)}
+.panel-lineup h3{font-weight:700}.panel-lineup p{font-size:1rem}
+.agenda{border-collapse:collapse;width:100%;text-align:left;margin:24px 0 15px;line-height:1.45}
+.agenda th,.agenda td{padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+.agenda th{font-weight:400}.agenda td:not([colspan]){font-variant-numeric:tabular-nums;width:7.5rem;white-space:nowrap;font-weight:600}
+.agenda .session th{font-size:1.1rem;background:#d9e8cd;font-weight:700;border-top:1px solid var(--rule)}
+.session span{float:right;font-weight:600;font-size:1rem}
+.panel-time{font-size:1rem}
+@media(max-width:990px){nav{justify-content:center;column-gap:15px}nav a{font-size:.82rem}}
+@media(min-width:601px) and (max-width:890px){nav{display:grid;grid-template-columns:repeat(4,auto);justify-items:center;justify-content:space-evenly;row-gap:14px;max-width:660px;margin-inline:auto}}
+@media(max-width:600px){nav{max-width:440px;gap:13px 17px;justify-content:center}nav a{font-size:.8125rem}.agenda th,.agenda td{padding:11px 9px}.agenda td:not([colspan]){width:5rem}.agenda th[scope="row"] span{font-size:.94rem}.agenda .session th{font-size:1rem}.panel-lineup{gap:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body id="top">
+<a class="skip" href="#about">Skip to workshop</a>
+<div class="wrap">
+<header>
+<a class="logo" aria-label="CHI ’27 Workshop home" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="119 40 1250 435" aria-hidden="true" fill="#2b436f">
+<defs><linearGradient id="arch" x1="0.36" y1="0.41" x2=".59" y2=".57"><stop stop-color="#2b436f"/><stop offset="1" stop-color="#f3b531"/></linearGradient></defs>
+<path d="M433 170Q450 166 445 197C442 225 427 274 416 286Q405 299 393 282C370 247 329 248 303 271C273 298 267 352 305 363C338 373 387 346 421 328C415 367 404 409 395 426C385 448 291 475 224 467C134 457 106 405 136 331C176 232 302 186 433 170Z"/>
+<path fill="url(#arch)" d="M425 437C451 367 467 245 481 161L568 147C564 189 548 274 575 278C606 284 625 195 636 137L724 122C697 208 670 319 683 356C704 411 798 371 836 347C905 301 996 284 1090 299C1194 314 1284 356 1353 414C1283 405 1224 407 1177 421C1150 364 1078 322 1004 323C913 324 861 373 792 406C740 431 634 455 598 430C571 411 599 354 585 329C579 317 562 319 553 342L533 422Q530 438 511 440Q470 443 425 437Z"/>
+<path d="M766 115L888 92C866 134 839 203 824 261Q816 293 846 302C804 328 754 347 732 342C691 333 730 203 766 115Z"/>
+<path fill="#f3b531" d="M785 417Q822 405 863 402L1160 390L1173 403L793 430Q771 431 785 417Z"/>
+<path fill="none" stroke="#f3b531" stroke-linecap="round" stroke-width="19" d="M838 428L878 356M911 424L945 326M998 419L1023 320M1082 418L1097 337"/>
+<path fill-rule="evenodd" d="M974 145L975 132C1033 154 1086 125 1107 140C1124 153 1076 181 1063 208C1052 229 1043 249 1048 266C1022 270 997 268 998 253C999 238 1024 214 1042 178C1023 178 1015 181 998 179C998 202 975 216 958 236Q982 236 993 239L991 267C943 256 897 286 882 277C870 270 896 242 916 226C943 204 959 187 952 176C947 168 932 172 925 187C920 196 888 198 881 194C871 188 907 122 974 145ZM974 145Q969 177 998 179Q997 155 974 145Z"/>
+<path id="spark" d="M1156 47Q1174 90 1227 92Q1176 101 1167 159Q1149 112 1093 109Q1146 99 1156 47Z"/>
+<path fill="#f3b531" d="M1290 92Q1308 133 1361 137Q1310 146 1302 203Q1282 159 1227 153Q1280 144 1290 92Z"/>
+<path fill="#ed696b" d="M1195 188Q1213 229 1265 234Q1215 241 1206 300Q1186 254 1132 250Q1185 241 1195 188Z"/>
+</svg><span>Workshop</span></a>
+<nav aria-label="Workshop sections"><a href="#about" aria-current="location">About</a><a href="#background">Background</a><a href="#themes">Goals</a><a href="#panel">Panel</a><a href="#participation">Call for Participation</a><a href="#schedule">Schedule</a><a href="#organizers">Organizers</a><a class="archive" href="https://sites.google.com/yale.edu/chi26-rcc-ai/" target="_blank" rel="noopener">CHI2026</a></nav>
+</header>
+<main>
+<article id="about">
+<h1>Toward Relationship-Centered Care with AI: <span>Evaluating AI’s Impact on Relational Outcomes in Healthcare</span></h1>
+<p class="info">CHI 2027 conference <i aria-hidden="true">·</i> <span>May 10–14, 2027 <i aria-hidden="true">·</i> Pittsburgh, PA, USA</span></p>
+<figure><img src="care.webp" width="1921" height="819" alt="A patient and clinician review an AI-drafted visit summary on a tablet. The clinician points to the edit icon next to the patient’s words, “I want to walk to the park again.” A yellow Pittsburgh bridge is visible through the window."></figure>
+<div class="intro">
+<p>Healthcare is built on relationships. As AI becomes increasingly involved in how patients, caregivers, and clinicians communicate and make decisions, how can we tell whether these human connections are flourishing or fading? This workshop explores how we can evaluate what matters most in care.</p>
+<p>Join us at CHI 2027 to explore how AI may impact, shape, and re-configure human–human relationships in healthcare. This includes group activities mapping out the space of relational outcomes and evaluation methodologies, as well as developing a shared research agenda for examining the role of AI in relationship-centered care.</p>
+</div></article>
+
+<section id="background">
+<h2>Background</h2>
+<p>Our <a href="https://sites.google.com/yale.edu/chi26-rcc-ai/about?authuser=0" target="_blank" rel="noopener">CHI 2026 workshop</a> introduced relationship-centered care (RCC) as a way to think about designing AI for healthcare around relationships. This year, we turn to evaluation. How can we tell when AI strengthens a relationship, strains it, or changes who takes responsibility for care?</p>
+<p>Healthcare AI evaluations often focus on accuracy, efficiency, usability, adoption, and satisfaction. These measures can miss how AI changes the way people communicate, make decisions, and coordinate care. A clinician might save time with an AI-generated summary while a caregiver comes away unsure who will follow up.</p>
+</section>
+
+<section id="themes">
+<h2>Workshop Goals</h2>
+<div class="topic"><h3>Which outcomes matter most?</h3>
+<p>We’ll identify relevant outcomes (e.g., trust, communication, empathy, agency, collaboration, shared understanding, and connectedness), when and for whom they matter most, and stakeholder perspectives on capturing them.</p></div>
+<div class="topic"><h3>How can we evaluate relationships across settings?</h3>
+<p>We’ll consider methods for studying how AI affects people in light of the specifics of different care settings and the capabilities offered by AI. For example, when would we need to simulate an interaction with AI (e.g., via role-play) vs. interviewing people about it?</p></div>
+<div class="topic"><h3>What should we study next?</h3>
+<p>We’ll develop a shared research agenda for relationship-centered AI in healthcare, identifying gaps in existing evaluations and priorities for study designs and evaluation frameworks.</p></div>
+</section>
+
+<section id="panel">
+<h2>Panel</h2>
+<p>Join our invited panelists for a 30-minute discussion on how to evaluate AI’s impact on relationships in healthcare.</p>
+<div class="panel-lineup">
+<svg width="54" height="54" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="28" cy="28" r="28" fill="#f9e2a4" stroke="none"/><circle cx="28" cy="21" r="6"/><circle cx="14" cy="25" r="4"/><circle cx="42" cy="25" r="4"/><path d="M17 40a11 11 0 0 1 22 0M7 38a7 7 0 0 1 10-6M49 38a7 7 0 0 0-10-6"/></svg>
+<div><h3>Invited panelists</h3><p>To be announced</p></div>
+</div>
+</section>
+
+<section id="participation">
+<h2>Call for Participation</h2>
+<p>We invite researchers, practitioners, and healthcare providers interested in how AI supports relationship-centered care and how to evaluate its effects. We ask participants to submit a <strong>2–4 page paper, excluding references</strong>, in one of two categories (see details under <a href="#submission-guidelines">submission guidelines</a>).</p>
+
+<div class="topic"><h3>Position paper</h3>
+<p>Draw on current or past research to describe how an AI system can support relationship-centered care and how you would evaluate that support. You might examine relationships between patients and providers, patients and caregivers, caregivers and providers, or members of a care team.</p></div>
+<div class="topic"><h3>Provocation</h3>
+<p>Share lessons from an accepted or rejected paper and pose questions about the research, methods, or challenges it raised. You can also propose an idea that challenges how we design or evaluate relationship-centered AI in healthcare.</p></div>
+
+<h3 class="subhead guidelines-title" id="submission-guidelines">Submission guidelines</h3>
+<dl class="guidelines">
+<div><dt>Length</dt><dd>2–4 pages, excluding references, for either category</dd></div>
+<div><dt>Format</dt><dd>Single-column PDF using the <a href="https://chi2027.acm.org/chi-publication-formats/" target="_blank" rel="noopener">ACM SIGCHI paper template</a></dd></div>
+<div><dt>Author names</dt><dd>Include author names. <strong>Do not anonymize</strong> your submission.</dd></div>
+<div class="deadline"><dt>Deadline</dt><dd><time datetime="2027-02-11">February 11, 2027</time></dd></div>
+<div><dt>Submission link</dt><dd><a href="https://docs.google.com/forms/d/e/1FAIpQLScpg0bKH4lkkGHJzvguOh7hqF10EW6AM1TY0CPh__o3-5imhw/viewform" target="_blank" rel="noopener">Submit your paper via Google Forms</a></dd></div>
+</dl>
+<h3 class="subhead">Review and participation</h3>
+<p>The organizers will review every submission. They’ll invite a subset of authors to present in a dedicated workshop session, based on the relevance of their submissions to workshop themes and the quality of their work.</p>
+<p><strong>At least one author of each accepted paper must attend the workshop.</strong> We’ll use the submitted papers to assign participants to discussion groups.</p>
+<p>Authors can choose to include their work in the workshop’s non-archival dissemination efforts.</p>
+<details><summary>Can I attend without presenting?</summary><p>Yes. Under <a href="https://chi2027.acm.org/authors/workshops/" target="_blank" rel="noopener">CHI 2027’s workshop policy</a>, all registered conference attendees may attend as space allows. However, priority is given to authors of accepted workshop papers. Only a subset of submissions that align with workshop themes will be selected for presentation.</p></details>
+</section>
+
+<section id="schedule">
+<h2>Schedule</h2>
+<p>We’ll meet in person for two 85-minute sessions during CHI 2027 in Pittsburgh. The workshop date, start time, and room will be announced here.</p>
+<table class="agenda" aria-label="Planned workshop activities and durations">
+<tbody>
+<tr class="session"><th colspan="2" scope="rowgroup">Session 1 <span>85 min</span></th></tr>
+<tr><td>10 min</td><th scope="row">Opening and framing</th></tr>
+<tr><td>30 min</td><th scope="row">Lightning presentations</th></tr>
+<tr><td>45 min</td><th scope="row">Activity 1: Relational outcome mapping</th></tr>
+</tbody>
+<tbody><tr class="break"><td colspan="2"><strong>Coffee break</strong> · Posters on display</td></tr></tbody>
+<tbody>
+<tr class="session"><th colspan="2" scope="rowgroup">Session 2 <span>85 min</span></th></tr>
+<tr><td>10 min</td><th scope="row">Interactive poster session <span>(continued from the break)</span></th></tr>
+<tr><td>45 min</td><th scope="row">Activity 2: Role-play proxy evaluation</th></tr>
+<tr><td>30 min</td><th scope="row">Cross-group synthesis and closing</th></tr>
+</tbody>
+</table>
+<p class="panel-time">The time for the <a href="#panel">30-minute invited panel</a> will be announced separately.</p>
+<div class="tools"><button id="calendar">Add to calendar</button><a href="https://chi2027.acm.org/" target="_blank" rel="noopener">CHI 2027 website</a></div>
+</section>
+<section id="organizers">
+<h2>Organizers</h2>
+<ul class="team" role="list">
+  <li>
+    <span class="portrait yasaman-sefidgar"><img src="organizers/yasaman-sefidgar.jpg" width="126" height="126" alt=""></span>
+    <h3>Yasaman S. Sefidgar</h3>
+    <p class="role">Assistant Professor</p>
+    <p>Texas A&amp;M University</p>
+    <p class="email"><a href="mailto:yasaman@tamu.edu">yasaman@<wbr>tamu.edu</a></p>
+  </li>
+  <li>
+    <span class="portrait woosuk-seo"><img src="organizers/woosuk-seo.jpg" width="126" height="126" alt=""></span>
+    <h3>Woosuk Seo</h3>
+    <p class="role">Postdoctoral Associate</p>
+    <p>Yale University</p>
+    <p class="email"><a href="mailto:woosuk.seo@yale.edu">woosuk.seo@<wbr>yale.edu</a></p>
+  </li>
+  <li>
+    <span class="portrait andrew-berry"><img src="organizers/andrew-berry.jpg" width="126" height="126" alt=""></span>
+    <h3>Andrew B.L. Berry</h3>
+    <p class="role">Associate Professor</p>
+    <p>Northwestern University</p>
+    <p class="email"><a href="mailto:andrew.berry@northwestern.edu">andrew.berry@<wbr>northwestern.edu</a></p>
+  </li>
+  <li>
+    <span class="portrait hyunggu-jung"><img src="organizers/hyunggu-jung.jpg" width="126" height="126" alt=""></span>
+    <h3>Hyunggu Jung</h3>
+    <p class="role">Associate Professor</p>
+    <p>Seoul National University</p>
+    <p class="email"><a href="mailto:hyunggu@snu.ac.kr">hyunggu@<wbr>snu.ac.kr</a></p>
+  </li>
+  <li>
+    <span class="portrait minjung-park"><img src="organizers/minjung-park.jpg" width="126" height="126" alt=""></span>
+    <h3>Minjung Park</h3>
+    <p class="role">Ph.D. Student</p>
+    <p>Carnegie Mellon University</p>
+    <p class="email"><a href="mailto:mpark2@andrew.cmu.edu">mpark2@<wbr>andrew.cmu.edu</a></p>
+  </li>
+  <li>
+    <span class="portrait isabel-schwaninger"><img src="organizers/isabel-schwaninger.jpg" width="126" height="126" alt=""></span>
+    <h3>Isabel Schwaninger</h3>
+    <p class="role">Postdoctoral Associate</p>
+    <p>University of Luxembourg</p>
+    <p class="email"><a href="mailto:isabel.schwaninger@uni.lu">isabel.schwaninger@<wbr>uni.lu</a></p>
+  </li>
+  <li>
+    <span class="portrait dong-whi-yoo"><img src="organizers/dong-whi-yoo.jpg" width="126" height="126" alt=""></span>
+    <h3>Dong Whi Yoo</h3>
+    <p class="role">Assistant Professor</p>
+    <p>Indiana University Indianapolis</p>
+    <p class="email"><a href="mailto:dy22@iu.edu">dy22@<wbr>iu.edu</a></p>
+  </li>
+</ul>
+</section>
+</main>
+<footer><a href="https://sites.google.com/yale.edu/chi26-rcc-ai/about?authuser=0" target="_blank" rel="noopener">CHI ’26 Workshop</a><a href="https://chi2027.acm.org/" target="_blank" rel="noopener">ACM CHI 2027</a><a href="#top">Back to top</a></footer>
+</div>
+<dialog aria-labelledby="calendar-label"><button class="close" aria-label="Close">×</button><h2 id="calendar-label">Add to calendar</h2><p>The workshop date will be announced separately.</p><a data-kind="call" download="CHI-2027-call.ics">Call announcement · Dec 17, 2026</a><a data-kind="deadline" download="CHI-2027-deadline.ics">Submission deadline · Feb 11, 2027</a><a data-kind="conference" download="CHI-2027.ics">Conference · May 10–14, 2027</a></dialog>
+<script>
+const dialog=document.querySelector('dialog');
+document.querySelector('#calendar').onclick=()=>dialog.showModal();
+document.querySelector('.close').onclick=()=>dialog.close();
+dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
+for(const a of document.querySelectorAll('[data-kind]')){
+const [summary,start,end]={
+  call:['Check the CHI 2027 workshop call for participation','20261217','20261218'],
+  deadline:['CHI 2027 relationship-centered care workshop submission deadline','20270211','20270212'],
+  conference:['CHI 2027 Conference in Pittsburgh','20270510','20270515']
+}[a.dataset.kind];
+const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//CHI Workshop//2027//EN','BEGIN:VEVENT','UID:chi27-care-'+a.dataset.kind+'@workshop.local','DTSTAMP:20261206T160000Z','SUMMARY:'+summary,'DTSTART;VALUE=DATE:'+start,'DTEND;VALUE=DATE:'+end,'TRANSP:TRANSPARENT','URL:https://chi2027.acm.org/authors/workshops/','END:VEVENT','END:VCALENDAR',''];
+a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(lines.join('\r\n'))}
+const links=[...document.querySelectorAll('nav a[href^="#"]')];
+function active(){let index=0;links.forEach((a,i)=>{if(document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.28)index=i});if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)index=links.length-1;links.forEach((a,i)=>i===index?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}
+addEventListener('scroll',active,{passive:true});active();
+</script>
+</body></html>
